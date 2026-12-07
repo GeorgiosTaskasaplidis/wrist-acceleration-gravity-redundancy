@@ -1,0 +1,16 @@
+
+feature_windows_30s_original_and_corrected.csv: 1690 windows, 118 positive, subjects 9
+  Spearman(H, sigma_m/E) = 0.9998;  Spearman(R, D_abs) = 0.9997
+  C5     mean per-subject AUC 0.858  (n=9, per-subject positives 9-26)
+  P4     mean per-subject AUC 0.875  (n=9, per-subject positives 9-26)
+  C5+P4  mean per-subject AUC 0.879  (n=9, per-subject positives 9-26)
+  C5 -> P4: ΔAUC +0.017 [-0.039, +0.059]
+  C5 -> C5+P4: ΔAUC +0.021 [-0.021, +0.053]
+
+features_60s_corrected.csv: 799 windows, 53 positive, subjects 9
+  Spearman(H, sigma_m/E) = 0.9999;  Spearman(R, D_abs) = 0.9996
+  C5     mean per-subject AUC 0.892  (n=9, per-subject positives 4-12)
+  P4     mean per-subject AUC 0.920  (n=9, per-subject positives 4-12)
+  C5+P4  mean per-subject AUC 0.919  (n=9, per-subject positives 4-12)
+  C5 -> P4: ΔAUC +0.028 [-0.025, +0.069]
+  C5 -> C5+P4: ΔAUC +0.026 [-0.027, +0.067]

@@ -1,0 +1,15 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pipeline_version": "v2-deterministic"
+  },
+  "features_file": "catsa_w30_fc0.1.csv",
+  "features_sha256": "43d7412f3555c1c4746bd73cc6b586a2f6da9f8027907b8dfc4e878fa04dd9bc",
+  "pipeline_sha256": "f51421c5f14b8825635ef2ec2b9f915e741257333a981fd6e35beca7f37eba64",
+  "bootstrap_seed": 20261128,
+  "n_boot": 10000
+}

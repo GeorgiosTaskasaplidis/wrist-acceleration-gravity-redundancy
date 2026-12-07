@@ -1,0 +1,60 @@
+{
+  "title": "Gravity-related redundancy of variance–entropy wrist-acceleration descriptors: code and results",
+  "upload_type": "software",
+  "version": "1.1.0",
+  "license": "MIT",
+  "description": "Code and participant-level results for an analysis of gravity-related redundancy of variance–entropy wrist-acceleration descriptors in stress-related classification. Deterministic leave-one-subject-out pipeline, gravity separation, redundancy diagnostics and external-dataset analyses for WESAD, PhysioNet stress/exercise, CATSA and AffectiveROAD. Raw recordings and window-level feature tables are not included; they are regenerated from the original datasets with the included scripts. Code is licensed MIT; results and documentation are licensed CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Taskasaplidis, Georgios V.",
+      "affiliation": "University of Western Macedonia"
+    },
+    {
+      "name": "Sinatkas, Ioannis",
+      "affiliation": "University of Western Macedonia"
+    },
+    {
+      "name": "Fotiadis, Dimitris A.",
+      "affiliation": "University of Western Macedonia"
+    },
+    {
+      "name": "Patrikakis, Charalampos Z.",
+      "affiliation": "University of West Attica"
+    }
+  ],
+  "keywords": [
+    "wrist accelerometry",
+    "gravity separation",
+    "feature redundancy",
+    "stress-related classification",
+    "WESAD",
+    "Empatica E4",
+    "leave-one-subject-out"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1145/3242969.3242985",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-conferencepaper"
+    },
+    {
+      "identifier": "10.13026/he0v-tf17",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.17632/g7vbwsxzcy.1",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.1145/3167132.3167395",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-conferencepaper"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+== 1. Numerical regime of descriptors in WESAD (438 windows, 60 s) ==
+energy (E, g): median 0.9905, range 0.9752-1.0686
+spectral_entropy H: median 0.0068, range 0.0000-0.3823
+Spearman(H, magnitude_std/E) = 0.9999   -> H tracks the AC/DC power ratio
+Spearman(smoothness, mean_abs_delta_magnitude) = 0.9997
+Spearman(normalized_micro_variance, micro_variance) = 0.9998
+Spearman(sii, spectral_entropy) = 0.9996
+Spearman(sdi_rel, sdi_abs) = 0.9999
+Spearman(micro_variance, magnitude_std) = 0.9701
+Share of triaxial variance NOT visible in magnitude (orientation/rotation): median 0.974
+
+== 2. Within-subject AUC per feature (stress vs baseline), mean over 15 subjects ==
+                  feature  mean_auc  n_auc_gt_0.5  mean_|auc-0.5|
+                   energy     0.534             9           0.322
+       dominant_frequency     0.762            14           0.263
+               smoothness     0.748            13           0.257
+ mean_abs_delta_magnitude     0.744            13           0.256
+           micro_variance     0.692            12           0.223
+normalized_micro_variance     0.693            12           0.222
+                      sii     0.662            11           0.214
+                  sdi_rel     0.655            11           0.214
+                  sdi_abs     0.654            11           0.213
+                      tii     0.624            11           0.211
+         spectral_entropy     0.656            11           0.210
+            magnitude_std     0.655            11           0.208
+              dynamic_rms     0.419             6           0.171
+
+== 3. LOSO logistic regression (C=1, balanced), per-subject AUC and Macro F1@0.5 ==
+-- raw features --
+dynamic_rms only                   AUC 0.581 (min 0.26)   F1 0.520
+energy only                        AUC 0.534 (min 0.00)   F1 0.447
+P4 (primary descriptors)           AUC 0.724 (min 0.44)   F1 0.651
+magnitude-only (no dynamic_rms)    AUC 0.805 (min 0.51)   F1 0.744
+C5 conventional                    AUC 0.932 (min 0.76)   F1 0.865
+C5 + P4                            AUC 0.932 (min 0.77)   F1 0.866
+C5 + P4 + C3                       AUC 0.932 (min 0.77)   F1 0.860
+C5 + P4 + C4                       AUC 0.932 (min 0.77)   F1 0.857
+-- within-subject z-scored --
+dynamic_rms only                   AUC 0.581 (min 0.26)   F1 0.538
+energy only                        AUC 0.534 (min 0.00)   F1 0.543
+P4 (primary descriptors)           AUC 0.731 (min 0.40)   F1 0.671
+magnitude-only (no dynamic_rms)    AUC 0.838 (min 0.62)   F1 0.762
+C5 conventional                    AUC 0.899 (min 0.64)   F1 0.826
+C5 + P4                            AUC 0.893 (min 0.65)   F1 0.820
+C5 + P4 + C3                       AUC 0.892 (min 0.65)   F1 0.823
+C5 + P4 + C4                       AUC 0.913 (min 0.68)   F1 0.845
+
+== 4. Paired incremental contrasts (raw features) ==
+C5 -> C5+P4                                          Δauc -0.0004 [-0.0053, +0.0037]  SD 0.0093  W/T/L 5/7/3  p=1.000
+C5 -> C5+P4                                          Δf1 +0.0009 [-0.0069, +0.0097]  SD 0.0158  W/T/L 1/13/1  p=1.000
+C5+P4 -> +C3                                         Δauc +0.0002 [-0.0032, +0.0035]  SD 0.0067  W/T/L 3/10/2  p=1.000
+C5+P4 -> +C4                                         Δauc +0.0006 [-0.0019, +0.0035]  SD 0.0056  W/T/L 4/7/4  p=0.820
+magnitude-only -> C5 (adds dynamic_rms)              Δauc +0.1268 [+0.0712, +0.1859]  SD 0.1170  W/T/L 14/0/1  p=0.001
+dynamic_rms only -> C5+P4                            Δauc +0.3509 [+0.2521, +0.4506]  SD 0.2062  W/T/L 15/0/0  p=0.000
+
+== 5. Power: minimal detectable paired difference (80% power, two-sided 5%) ==
+C5 -> C5+P4 (AUC): SD of paired diff 0.0093 -> MDE ≈ 0.0067
+C5 -> C5+P4 (F1): SD 0.0158 -> MDE ≈ 0.0114
+
+== 6. Residual information: do P4 predict y after regressing out C5 (within subject)? ==
+smoothness                   R²(on C5) 1.000   residual within-subject AUC mean 0.622, |AUC-0.5| 0.216
+micro_variance               R²(on C5) 0.927   residual within-subject AUC mean 0.425, |AUC-0.5| 0.189
+normalized_micro_variance    R²(on C5) 0.929   residual within-subject AUC mean 0.426, |AUC-0.5| 0.188
+spectral_entropy             R²(on C5) 0.961   residual within-subject AUC mean 0.454, |AUC-0.5| 0.149
+sii                          R²(on C5) 0.961   residual within-subject AUC mean 0.445, |AUC-0.5| 0.146
+sdi_abs                      R²(on C5) 0.868   residual within-subject AUC mean 0.457, |AUC-0.5| 0.153
+sdi_rel                      R²(on C5) 0.871   residual within-subject AUC mean 0.459, |AUC-0.5| 0.153
+tii                          R²(on C5) 0.894   residual within-subject AUC mean 0.582, |AUC-0.5| 0.167

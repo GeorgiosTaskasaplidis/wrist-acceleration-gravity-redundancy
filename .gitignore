@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# window-level feature tables are regenerated from the raw recordings and not redistributed
+data/*.csv
+external/*/data/*.csv
+rerun/
+out_*/

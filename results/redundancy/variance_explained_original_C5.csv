@@ -1,0 +1,17 @@
+transform,descriptor,R2_on_C5
+log,R_o,0.999979
+log,V_o,0.970998
+log,Vr_o,0.970753
+log,H_o,0.999887
+log,VHadd_o,0.999413
+log,VHabs_o,0.987389
+log,VHrel_o,0.987288
+log,VHquad_o,0.972699
+untransformed,R_o,0.999925
+untransformed,V_o,0.927283
+untransformed,Vr_o,0.929180
+untransformed,H_o,0.961415
+untransformed,VHadd_o,0.960868
+untransformed,VHabs_o,0.867796
+untransformed,VHrel_o,0.870649
+untransformed,VHquad_o,0.893774

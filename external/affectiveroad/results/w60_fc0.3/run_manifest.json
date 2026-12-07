@@ -1,0 +1,15 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pipeline_version": "v2-deterministic"
+  },
+  "features_file": "ar_w60_fc0.3.csv",
+  "features_sha256": "46a90db532959a5d8aa336f91cad5ba29c7c600785b3900495f023ace7afc04e",
+  "pipeline_sha256": "f51421c5f14b8825635ef2ec2b9f915e741257333a981fd6e35beca7f37eba64",
+  "bootstrap_seed": 20261128,
+  "n_boot": 10000
+}

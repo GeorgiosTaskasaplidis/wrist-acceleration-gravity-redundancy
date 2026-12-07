@@ -1,0 +1,15 @@
+{
+  "environment": {
+    "python": "3.13.18",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "pipeline_version": "v2-deterministic"
+  },
+  "features_file": "pn_stress_w30_fc1.csv",
+  "features_sha256": "e70233432d7cb9377f7a3642a22e20095effe1e4bb27d678113c67669202c917",
+  "pipeline_sha256": "f51421c5f14b8825635ef2ec2b9f915e741257333a981fd6e35beca7f37eba64",
+  "bootstrap_seed": 20261128,
+  "n_boot": 10000
+}

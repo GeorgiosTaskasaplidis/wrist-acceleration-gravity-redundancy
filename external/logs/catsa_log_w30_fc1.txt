@@ -1,0 +1,62 @@
+C5                 AUC 0.6820  F1 0.5708  LL 0.6546
+C5+P4o             AUC 0.6743  F1 0.5622  LL 0.6554
+C5+P4o+C4o         AUC 0.6719  F1 0.5606  LL 0.6552
+C5+CG              AUC 0.6944  F1 0.5696  LL 0.6506
+C5+CG+P4b          AUC 0.6844  F1 0.5682  LL 0.6461
+C5+CG+P4b+C4b      AUC 0.6846  F1 0.5730  LL 0.6459
+C5+P4b             AUC 0.6863  F1 0.5760  LL 0.6457
+C5+CH+P4h          AUC 0.6607  F1 0.5511  LL 0.6562
+C5+CH              AUC 0.6730  F1 0.5722  LL 0.6560
+/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 15 iteration(s) (status=2):
+ABNORMAL: 
+
+You might also want to scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+Please also refer to the documentation for alternative solver options:
+    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
+  n_iter_i = _check_optimize_result(
+CG                 AUC 0.5620  F1 0.5157  LL 0.6916
+CG+P4b             AUC 0.6431  F1 0.5600  LL 0.6639
+P4o                AUC 0.6543  F1 0.5579  LL 0.6614
+P4b                AUC 0.6469  F1 0.5530  LL 0.6634
+TILT               AUC 0.7187  F1 0.5684  LL 0.6504
+C5+TILT            AUC 0.7356  F1 0.5665  LL 0.6412
+C5+CG+TILT         AUC 0.7370  F1 0.5700  LL 0.6360
+C5+CG+TILT+P4b     AUC 0.7330  F1 0.5724  LL 0.6335
+C5+H_noDC          AUC 0.6720  F1 0.5712  LL 0.6566
+
+--- auc ---
+id   delta  ci95_low  ci95_high  wins  ties  losses  p_wilcoxon  p_holm equiv_pm0.01
+K1 -0.0100   -0.0419    +0.0144    19     8      23     +0.8464 +1.0000        False
+K2 +0.0002   -0.0039    +0.0046    15    20      15     +0.9374 +1.0000         True
+K3 +0.0043   -0.0335    +0.0381    27     2      21     +0.1870 +0.8796        False
+K4 -0.0041   -0.0191    +0.0093    26     5      19     +0.5073 +1.0000        False
+K5 +0.0811   +0.0267    +0.1369    29     2      19     +0.0180 +0.1079        False
+K6 -0.0122   -0.0283    +0.0035    20     3      27     +0.1759 +0.8796        False
+R0 -0.0078   -0.0183    +0.0013    17     9      24     +0.3157     NaN        False
+D1 +0.0535   +0.0146    +0.0943    33     1      16     +0.0131     NaN        False
+D2 -0.0100   -0.0185    -0.0028    11    17      22     +0.0315     NaN        False
+
+--- f1 ---
+id   delta  ci95_low  ci95_high  wins  ties  losses  p_wilcoxon  p_holm equiv_pm0.01
+K1 -0.0015   -0.0264    +0.0225    21    13      16     +0.6183     NaN          NaN
+K2 +0.0048   -0.0114    +0.0206    13    26      11     +0.6585     NaN          NaN
+K3 +0.0052   -0.0380    +0.0474    22    12      16     +0.5171     NaN          NaN
+K4 +0.0024   -0.0284    +0.0318    21    12      17     +0.6530     NaN          NaN
+K5 +0.0444   +0.0056    +0.0831    29     4      17     +0.0484     NaN          NaN
+K6 -0.0211   -0.0447    +0.0011    16    12      22     +0.1609     NaN          NaN
+R0 -0.0086   -0.0262    +0.0089    11    25      14     +0.4533     NaN          NaN
+D1 -0.0043   -0.0466    +0.0388    26     6      18     +0.9615     NaN          NaN
+D2 +0.0004   -0.0103    +0.0121     9    32       9     +0.9642     NaN          NaN
+
+--- logloss ---
+id   delta  ci95_low  ci95_high  wins  ties  losses  p_wilcoxon  p_holm equiv_pm0.01
+K1 -0.0045   -0.0111    +0.0021    22     0      28     +0.1602     NaN          NaN
+K2 -0.0002   -0.0017    +0.0014    21     0      29     +0.4840     NaN          NaN
+K3 -0.0089   -0.0200    +0.0020    23     0      27     +0.2184     NaN          NaN
+K4 -0.0025   -0.0101    +0.0047    27     0      23     +0.8583     NaN          NaN
+K5 -0.0276   -0.0464    -0.0090    18     0      32     +0.0101     NaN          NaN
+K6 +0.0001   -0.0061    +0.0068    22     0      28     +0.4962     NaN          NaN
+R0 +0.0009   -0.0037    +0.0063    19     0      31     +0.3616     NaN          NaN
+D1 -0.0133   -0.0417    +0.0171    17     0      33     +0.2078     NaN          NaN
+D2 +0.0021   -0.0002    +0.0049    28     0      22     +0.1689     NaN          NaN

@@ -1,0 +1,6 @@
+{"datasets": [
+ {"name": "WESAD", "results": "results/gravity_{cfg}", "features": "data/features_{cfg}_baseline_vs_stress.csv"},
+ {"name": "PhysioNet", "results": "external/physionet/results/{cfg}", "features": "external/physionet/data/pn_stress_{cfg}.csv"},
+ {"name": "CATSA", "results": "external/catsa/results/{cfg}", "features": "external/catsa/data/catsa_{cfg}.csv"},
+ {"name": "AffectiveROAD", "results": "external/affectiveroad/results/{cfg}", "features": "external/affectiveroad/data/ar_{cfg}.csv"}
+]}
