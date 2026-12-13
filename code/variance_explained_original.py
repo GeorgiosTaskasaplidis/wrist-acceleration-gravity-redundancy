@@ -1,6 +1,8 @@
 """Main Section 4.1: within-participant variance of the original descriptors and composites explained by C5 (WESAD,
-60 s), with log-transformed features z-scored within participant (as in the classifiers) and, for Table S5,
-untransformed. Usage: python variance_explained_original.py <wesad_gravity_removal.py> <features_w60_fc0.3.csv> <out.csv>"""
+60 s), with features centred within participant: log-transformed (as in the classifiers; main text) and, for the
+residual table of the supplement, untransformed.
+Rounds 12.12-12.13 (13 December 2026): both branches are centred, not z-scored, within participant (see
+variance_explained.py). Usage: python variance_explained_original.py <wesad_gravity_removal.py> <features_w60_fc0.3.csv> <out.csv>"""
 import importlib.util, sys
 import numpy as np, pandas as pd
 s = importlib.util.spec_from_file_location("g", sys.argv[1]); g = importlib.util.module_from_spec(s); s.loader.exec_module(g)
@@ -11,7 +13,7 @@ for tr in ["log", "untransformed"]:
     if tr == "log":
         X = np.log(np.abs(X) + 1e-12)
     X["subject"] = d.subject
-    Z = X.groupby("subject")[C5 + tgt].transform(lambda v: (v - v.mean()) / (v.std() + 1e-12))
+    Z = X.groupby("subject")[C5 + tgt].transform(lambda v: v - v.mean())
     A = np.column_stack([np.ones(len(Z)), Z[C5].to_numpy()])
     for c in tgt:
         b, *_ = np.linalg.lstsq(A, Z[c].to_numpy(), rcond=None); r = Z[c].to_numpy() - A @ b

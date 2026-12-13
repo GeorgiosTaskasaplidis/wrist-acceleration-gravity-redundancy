@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this code or these results, please cite this archive."
 type: software
 title: "Gravity-related redundancy of variance–entropy wrist-acceleration descriptors: code and results"
-version: 1.1.0
+version: 1.1.1
 license: MIT
 authors:
   - family-names: Taskasaplidis

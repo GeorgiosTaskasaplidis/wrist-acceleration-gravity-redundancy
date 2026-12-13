@@ -1,7 +1,10 @@
 """Exact re-analysis of the residual-information check of Supplementary Section S4.1 (Table S5), with a proper null.
 
-Procedure (as in descriptor_value.py): every feature is z-scored within participant; each descriptor is regressed on
-C5 (pooled least squares with intercept); the residual is used as a within-participant score.
+Procedure: every feature is centred within participant; each descriptor is regressed on C5 (pooled least squares with
+intercept, i.e. coefficients common to all participants); the residual is used as a within-participant score.
+Round 12.13 (13 December 2026): centred instead of z-scored within participant. Z-scoring each participant separately
+forces participant-specific coefficients into one pooled fit and inflates the unexplained variance (see
+variance_explained.py). Raw-feature AUCs are unaffected (AUC is invariant to a within-participant affine change).
 For each descriptor (and, for comparison, the raw features):
   * participant-level AUC (stress vs baseline);
   * magnitude: mean |AUC - 0.5| compared with a label-permutation null that keeps each participant's own class counts
@@ -37,7 +40,7 @@ P4 = {"smoothness": "R", "micro_variance": "V", "normalized_micro_variance": "Vr
 C4 = {"sii": "VH_add", "sdi_abs": "VH_abs", "sdi_rel": "VH_rel", "tii": "VH_quad"}
 z = d.copy()
 cols = C5 + list(P4) + list(C4)
-z[cols] = z.groupby("subject")[cols].transform(lambda s: (s - s.mean()) / (s.std() + 1e-12))
+z[cols] = z.groupby("subject")[cols].transform(lambda s: s - s.mean())
 X5 = np.column_stack([np.ones(len(z)), z[C5].to_numpy()])
 subj = z.subject.to_numpy(); y = z.y.to_numpy().astype(int); S = sorted(z.subject.unique())
 idx = {s: np.flatnonzero(subj == s) for s in S}
