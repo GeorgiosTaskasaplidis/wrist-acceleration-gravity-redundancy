@@ -4,6 +4,9 @@ functions of wesad_gravity_removal.py. Each participant has four separate 180-s 
 Stress (y = 1): Stroop, Logic, Sudoku; non-stress (y = 0): Baseline.
 Because the conditions are separate files, the zero-phase high-pass is applied per file (scipy default
 odd padding); non-overlapping windows start at sample 0 of each file.
+Three Baseline files (Sub30, Sub32, Sub50) contain the two Empatica E4 header rows (start time in Unix time,
+sampling rate) below the column names; they are removed by a label-independent rule (first row identical
+across columns and > 1e8, second row equal to 32), leaving 5,758 samples (v1.1.2; see CHANGELOG.md).
 Usage: python catsa_features.py <wesad_gravity_removal.py> <CATSA dir> <out_dir>
 """
 import sys
@@ -29,7 +32,10 @@ def main():
             rows = []
             for s in subs:
                 for cond, y in CONDS.items():
-                    acc = pd.read_csv(s / cond / "ACC.csv").to_numpy(float) / 64.0
+                    raw = pd.read_csv(s / cond / "ACC.csv").to_numpy(float)
+                    if len(raw) > 2 and np.all(raw[0] == raw[0, 0]) and raw[0, 0] > 1e8 and np.all(raw[1] == 32.0):
+                        raw = raw[2:]  # E4 header rows (start time, sampling rate) left in three Baseline files
+                    acc = raw / 64.0
                     a_body = sosfiltfilt(sos, acc, axis=0); grav = acc - a_body
                     m_hp = sosfiltfilt(sos, np.linalg.norm(acc, axis=1))
                     win = w * FS

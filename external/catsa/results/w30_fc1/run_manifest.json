@@ -8,7 +8,7 @@
     "pipeline_version": "v2-deterministic"
   },
   "features_file": "catsa_w30_fc1.csv",
-  "features_sha256": "c3e7da228b73c84440d444bafa56311839fc724d63c6b242c07615f1161989fa",
+  "features_sha256": "919131529fe76aa84b671f36b72444a2a663a3c224c22814bafc54fb237d69d9",
   "pipeline_sha256": "f51421c5f14b8825635ef2ec2b9f915e741257333a981fd6e35beca7f37eba64",
   "bootstrap_seed": 20261128,
   "n_boot": 10000

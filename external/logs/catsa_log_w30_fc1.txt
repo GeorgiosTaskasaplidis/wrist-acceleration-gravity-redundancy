@@ -1,62 +1,54 @@
-C5                 AUC 0.6820  F1 0.5708  LL 0.6546
-C5+P4o             AUC 0.6743  F1 0.5622  LL 0.6554
-C5+P4o+C4o         AUC 0.6719  F1 0.5606  LL 0.6552
-C5+CG              AUC 0.6944  F1 0.5696  LL 0.6506
-C5+CG+P4b          AUC 0.6844  F1 0.5682  LL 0.6461
-C5+CG+P4b+C4b      AUC 0.6846  F1 0.5730  LL 0.6459
-C5+P4b             AUC 0.6863  F1 0.5760  LL 0.6457
-C5+CH+P4h          AUC 0.6607  F1 0.5511  LL 0.6562
-C5+CH              AUC 0.6730  F1 0.5722  LL 0.6560
-/usr/local/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py:599: ConvergenceWarning: lbfgs failed to converge after 15 iteration(s) (status=2):
-ABNORMAL: 
-
-You might also want to scale the data as shown in:
-    https://scikit-learn.org/stable/modules/preprocessing.html
-Please also refer to the documentation for alternative solver options:
-    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression
-  n_iter_i = _check_optimize_result(
-CG                 AUC 0.5620  F1 0.5157  LL 0.6916
-CG+P4b             AUC 0.6431  F1 0.5600  LL 0.6639
-P4o                AUC 0.6543  F1 0.5579  LL 0.6614
-P4b                AUC 0.6469  F1 0.5530  LL 0.6634
-TILT               AUC 0.7187  F1 0.5684  LL 0.6504
-C5+TILT            AUC 0.7356  F1 0.5665  LL 0.6412
-C5+CG+TILT         AUC 0.7370  F1 0.5700  LL 0.6360
-C5+CG+TILT+P4b     AUC 0.7330  F1 0.5724  LL 0.6335
-C5+H_noDC          AUC 0.6720  F1 0.5712  LL 0.6566
+C5                 AUC 0.6741  F1 0.5628  LL 0.6628
+C5+P4o             AUC 0.6675  F1 0.5564  LL 0.6639
+C5+P4o+C4o         AUC 0.6662  F1 0.5563  LL 0.6642
+C5+CG              AUC 0.6825  F1 0.5553  LL 0.6556
+C5+CG+P4b          AUC 0.6771  F1 0.5386  LL 0.6553
+C5+CG+P4b+C4b      AUC 0.6762  F1 0.5466  LL 0.6554
+C5+P4b             AUC 0.6811  F1 0.5572  LL 0.6546
+C5+CH+P4h          AUC 0.6604  F1 0.5490  LL 0.6655
+C5+CH              AUC 0.6728  F1 0.5536  LL 0.6637
+CG                 AUC 0.6811  F1 0.5633  LL 0.6504
+CG+P4b             AUC 0.6798  F1 0.5560  LL 0.6504
+P4o                AUC 0.6555  F1 0.5532  LL 0.6635
+P4b                AUC 0.6809  F1 0.5478  LL 0.6496
+TILT               AUC 0.7326  F1 0.5633  LL 0.6448
+C5+TILT            AUC 0.7256  F1 0.5348  LL 0.6568
+C5+CG+TILT         AUC 0.7294  F1 0.5459  LL 0.6487
+C5+CG+TILT+P4b     AUC 0.7240  F1 0.5479  LL 0.6484
+C5+H_noDC          AUC 0.6676  F1 0.5486  LL 0.6663
 
 --- auc ---
 id   delta  ci95_low  ci95_high  wins  ties  losses  p_wilcoxon  p_holm equiv_pm0.01
-K1 -0.0100   -0.0419    +0.0144    19     8      23     +0.8464 +1.0000        False
-K2 +0.0002   -0.0039    +0.0046    15    20      15     +0.9374 +1.0000         True
-K3 +0.0043   -0.0335    +0.0381    27     2      21     +0.1870 +0.8796        False
-K4 -0.0041   -0.0191    +0.0093    26     5      19     +0.5073 +1.0000        False
-K5 +0.0811   +0.0267    +0.1369    29     2      19     +0.0180 +0.1079        False
-K6 -0.0122   -0.0283    +0.0035    20     3      27     +0.1759 +0.8796        False
-R0 -0.0078   -0.0183    +0.0013    17     9      24     +0.3157     NaN        False
-D1 +0.0535   +0.0146    +0.0943    33     1      16     +0.0131     NaN        False
-D2 -0.0100   -0.0185    -0.0028    11    17      22     +0.0315     NaN        False
+K1 -0.0054   -0.0256    +0.0109    27     3      20     +0.6945 +1.0000        False
+K2 -0.0009   -0.0024    +0.0006     5    36       9     +0.3638 +1.0000         True
+K3 +0.0070   -0.0260    +0.0376    28     0      22     +0.2645 +1.0000        False
+K4 -0.0054   -0.0136    +0.0020    16    15      19     +0.4229 +1.0000        False
+K5 -0.0013   -0.0089    +0.0071    15    12      23     +0.3565 +1.0000         True
+K6 -0.0123   -0.0233    -0.0009    15     7      28     +0.0233 +0.1400        False
+R0 -0.0066   -0.0141    +0.0003    13    15      22     +0.1153     NaN        False
+D1 +0.0515   +0.0141    +0.0913    30     3      17     +0.0164     NaN        False
+D2 -0.0064   -0.0133    -0.0009    13    16      21     +0.1068     NaN        False
 
 --- f1 ---
 id   delta  ci95_low  ci95_high  wins  ties  losses  p_wilcoxon  p_holm equiv_pm0.01
-K1 -0.0015   -0.0264    +0.0225    21    13      16     +0.6183     NaN          NaN
-K2 +0.0048   -0.0114    +0.0206    13    26      11     +0.6585     NaN          NaN
-K3 +0.0052   -0.0380    +0.0474    22    12      16     +0.5171     NaN          NaN
-K4 +0.0024   -0.0284    +0.0318    21    12      17     +0.6530     NaN          NaN
-K5 +0.0444   +0.0056    +0.0831    29     4      17     +0.0484     NaN          NaN
-K6 -0.0211   -0.0447    +0.0011    16    12      22     +0.1609     NaN          NaN
-R0 -0.0086   -0.0262    +0.0089    11    25      14     +0.4533     NaN          NaN
-D1 -0.0043   -0.0466    +0.0388    26     6      18     +0.9615     NaN          NaN
-D2 +0.0004   -0.0103    +0.0121     9    32       9     +0.9642     NaN          NaN
+K1 -0.0167   -0.0383    +0.0040    14    19      17     +0.4088     NaN          NaN
+K2 +0.0080   -0.0007    +0.0177     8    38       4     +0.3269     NaN          NaN
+K3 -0.0056   -0.0460    +0.0329    28    10      12     +0.2056     NaN          NaN
+K4 +0.0020   -0.0195    +0.0236    18    19      13     +0.5730     NaN          NaN
+K5 -0.0073   -0.0282    +0.0137    15    19      16     +0.6619     NaN          NaN
+K6 -0.0046   -0.0210    +0.0125    11    23      16     +0.3954     NaN          NaN
+R0 -0.0063   -0.0152    +0.0029     6    31      13     +0.1424     NaN          NaN
+D1 -0.0280   -0.0653    +0.0085    17     9      24     +0.1938     NaN          NaN
+D2 -0.0142   -0.0261    -0.0036     5    31      14     +0.0495     NaN          NaN
 
 --- logloss ---
 id   delta  ci95_low  ci95_high  wins  ties  losses  p_wilcoxon  p_holm equiv_pm0.01
-K1 -0.0045   -0.0111    +0.0021    22     0      28     +0.1602     NaN          NaN
-K2 -0.0002   -0.0017    +0.0014    21     0      29     +0.4840     NaN          NaN
-K3 -0.0089   -0.0200    +0.0020    23     0      27     +0.2184     NaN          NaN
-K4 -0.0025   -0.0101    +0.0047    27     0      23     +0.8583     NaN          NaN
-K5 -0.0276   -0.0464    -0.0090    18     0      32     +0.0101     NaN          NaN
-K6 +0.0001   -0.0061    +0.0068    22     0      28     +0.4962     NaN          NaN
-R0 +0.0009   -0.0037    +0.0063    19     0      31     +0.3616     NaN          NaN
-D1 -0.0133   -0.0417    +0.0171    17     0      33     +0.2078     NaN          NaN
-D2 +0.0021   -0.0002    +0.0049    28     0      22     +0.1689     NaN          NaN
+K1 -0.0004   -0.0049    +0.0044    20     0      30     +0.5399     NaN          NaN
+K2 +0.0001   -0.0000    +0.0003    24     0      26     +0.3823     NaN          NaN
+K3 -0.0082   -0.0220    +0.0052    25     0      25     +0.4147     NaN          NaN
+K4 -0.0003   -0.0057    +0.0046    28     0      22     +0.5085     NaN          NaN
+K5 -0.0000   -0.0021    +0.0021    21     0      29     +0.8205     NaN          NaN
+K6 +0.0018   -0.0029    +0.0072    23     0      27     +0.7464     NaN          NaN
+R0 +0.0011   -0.0013    +0.0037    24     0      26     +0.7537     NaN          NaN
+D1 -0.0059   -0.0364    +0.0269    19     0      31     +0.3983     NaN          NaN
+D2 +0.0035   +0.0013    +0.0065    33     0      17     +0.0009     NaN          NaN
